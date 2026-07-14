@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="box" style="width: 50px;
+                         height: 50px;
+                         background: red;
+                         position: relative; ">
+    </div>
+
+    <button onclick="move()">Move Box</button>
+    <script>
+        function move(){
+            let box=document.getElementById("box");
+            let position=0;
+            let id= setInterval(frame, 10);   //speed sathi
+            function frame(){
+            
+              //position sathi
+            
+                if(position==1000){
+                    clearInterval(id);
+                }else{
+                    position++;
+                    box.style.left = position + "px";
+                }
+            }
+        }
+    </script>
+    
+</body>
+</html>

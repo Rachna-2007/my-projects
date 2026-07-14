@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h1, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Pattern Using nested for</h1>
+  
+    <h2>Pattern</h2>
+    <p id="demo"></p>
+    
+    <script>
+
+        let Pattern ="";
+        for(let i = 1; i <= 3 ; i++)
+    {
+        for(let j = 1; j <= i; j++){
+
+            Pattern += "*";         
+        }
+          Pattern +="<br>";
+    }
+     document.getElementById("demo").innerHTML = Pattern;
+    </script>
+
+    <h2>Reverse Pattern</h2>
+    <p id="demo1"></p>
+
+    <script>
+         let pattern ="";
+    for(let x = 3; x >= 1 ; x--)
+    {
+        for(let  z = 1; z <= x; z++){
+
+            pattern += "*";         
+        }
+          pattern +="<br>";
+    }
+     
+      document.getElementById("demo1").innerHTML = pattern;
+    </script>
+  
+    
+</body>
+</html>

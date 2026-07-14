@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Pattern using while</h1>
+    <p id="demo"></p>
+    <script>
+        let pattern ="";
+        let i=1;
+        while(i <= 3){
+            let j = 1;
+            while(j <= i){
+                pattern += "*";
+                j++;
+            }
+            pattern += "<br>";
+            i++;
+        }
+        document.getElementById("demo").innerHTML = pattern;
+    </script>
+
+    <h1>Reverse Pattern</h1>
+     <p id="demo1"></p>
+    <script>
+        let Pattern ="";
+        let x=3;
+        while(x >= 1){
+            let z = 1;
+            while(z <= x){
+                Pattern += "*";
+                z++;
+            }
+            Pattern += "<br>";
+            x--;
+        }
+        document.getElementById("demo1").innerHTML = Pattern;
+        </script>
+    
+</body>
+</html>

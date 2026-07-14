@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h1, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Else-If Statement</h1>
+    
+    <p id="demo"></p>
+    <script>
+        let score = 85;
+        let text;
+
+        if(score >= 90){
+            text = "Grade A";
+        }
+        else if(score >=80){
+            text = "Grade B";
+
+        }
+        else if(score >= 70){
+            text = "Grade C";
+        }
+        else if(score >= 60){
+            text = "Grade D";
+
+        }
+        else if(score >= 50){
+            text = "Grade E";
+
+        }
+        else{
+            text = "Fail";
+        }
+
+        document.getElementById("demo").innerHTML= "Grade for your score "+ score +" is " +text;
+    </script>
+</body>
+</html>

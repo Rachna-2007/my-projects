@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h1, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Nested IF and Logical AND</h1>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script>
+        let age = 18;
+        let country = "India";
+        let text = "You can not Drive";
+
+
+        if(country="India")
+    {
+        if(age>=18){
+            text = "You can drive in India";
+        }
+    }
+
+//Logical AND
+    if(country == "India" && age >=18){
+        text = "You can drive in india";
+    }
+    document.getElementById("demo").innerHTML = "Nested if " + text;
+    document.getElementById("demo1").innerHTML = "Logical AND " + text;
+    </script>
+</body>
+</html>

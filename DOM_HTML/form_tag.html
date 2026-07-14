@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+</head>
+<body>
+    <form onsubmit="return validate()">
+        <input type="text" id="name">
+       <!-- <input type="number" id="number">-->
+        <button type="submit">Submit</button>
+    </form>
+
+
+    <script>
+        function validate(){
+            let name = document.getElementById("name").value;
+           //  let number = document.getElementById("number").value;
+            if(name==""){
+                alert("Name Required");
+                return false;
+            }
+            return true;
+            
+           
+        
+        }
+    </script>
+</body>
+</html>
